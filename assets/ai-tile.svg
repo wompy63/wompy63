@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI and Machine Learning">
+  <rect width="48" height="48" rx="10" fill="#242938" />
+  <rect x="0.5" y="0.5" width="47" height="47" rx="9.5" stroke="#3F3F46" stroke-opacity="0.6" />
+  <path d="M24 12L33 17.5V30.5L24 36L15 30.5V17.5L24 12Z" stroke="#A78BFA" stroke-width="1.8" stroke-linejoin="round" />
+  <circle cx="24" cy="24" r="3.2" fill="#8B5CF6" />
+  <line x1="24" y1="12" x2="24" y2="20.8" stroke="#A78BFA" stroke-width="1.5" />
+  <line x1="33" y1="30.5" x2="26.8" y2="25.8" stroke="#A78BFA" stroke-width="1.5" />
+  <line x1="15" y1="30.5" x2="21.2" y2="25.8" stroke="#A78BFA" stroke-width="1.5" />
+</svg>
